@@ -1,0 +1,4 @@
+{
+  "mdb.defaultConnectionSavingLocation": "Workspace",
+  "mdb.connectionSavingSecretStorageLocation": "SecretStorage"
+}
